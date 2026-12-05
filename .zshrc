@@ -21,4 +21,5 @@ function y() {
 export PATH="$HOME/.grok/bin:$PATH"
 export PATH="$HOME/bin:$PATH"
 
-. "$HOME/.local/bin/env"
+# uv's standalone installer writes this file. The distro package does not.
+[[ -r "$HOME/.local/bin/env" ]] && . "$HOME/.local/bin/env"
