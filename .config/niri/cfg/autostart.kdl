@@ -3,3 +3,4 @@
 // Noctalia v5: https://docs.noctalia.dev/noctalia/getting-started/running-the-shell/
 
     spawn-at-startup "noctalia"
+    spawn-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
