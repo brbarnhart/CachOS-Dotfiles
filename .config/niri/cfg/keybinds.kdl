@@ -93,8 +93,6 @@ binds {
         spawn-sh "noctalia msg theme-mode-toggle";
     }
 
-    // The v4 keybind-cheatsheet plugin is Quickshell-only. This opens Niri's overlay.
-    Mod+F1                              hotkey-overlay-title="Keybind Cheatsheet" {
-        show-hotkey-overlay;
-    }
+    // Cheatsheet
+    Mod+F1 { spawn "noctalia" "msg" "panel-toggle" "kenn/keybind-cheatsheet:cheatsheet"; }
 }
